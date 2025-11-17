@@ -1,0 +1,76 @@
+.folder-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: #fafafa;
+  padding: 16px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s;
+}
+
+.folder-selector:hover {
+  border-color: #0078d4;
+  box-shadow: 0 2px 8px rgba(0, 120, 212, 0.1);
+}
+
+.folder-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: 'Segoe UI', sans-serif;
+  margin-bottom: 4px;
+}
+
+.folder-input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.folder-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #d1d1d1;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  cursor: text;
+  -webkit-app-region: no-drag;
+  transition: all 0.2s;
+}
+
+.folder-input:focus {
+  outline: none;
+  border-color: #0078d4;
+  box-shadow: 0 0 0 3px rgba(0, 120, 212, 0.1);
+}
+
+.folder-browse-btn {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #0078d4 0%, #106ebe 100%);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+  -webkit-app-region: no-drag;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 120, 212, 0.2);
+}
+
+.folder-browse-btn:hover {
+  background: linear-gradient(135deg, #106ebe 0%, #005a9e 100%);
+  box-shadow: 0 4px 8px rgba(0, 120, 212, 0.3);
+  transform: translateY(-1px);
+}
+
+.folder-browse-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0, 120, 212, 0.2);
+}
+

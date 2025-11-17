@@ -1,0 +1,99 @@
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 12px;
+}
+
+.results-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.results-content {
+  background-color: #ffffff;
+  border: 2px solid #d1d1d1;
+  border-radius: 6px;
+  padding: 16px;
+  font-size: 13px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  color: #1a1a1a;
+  max-height: 250px;
+  overflow-y: auto;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.results-section {
+  margin-bottom: 12px;
+}
+
+.results-section:last-child {
+  margin-bottom: 0;
+}
+
+.results-divider {
+  border-top: 1px solid #ddd;
+  margin: 8px 0;
+}
+
+.results-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #1a1a1a;
+}
+
+.results-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.stat-item {
+  line-height: 1.6;
+}
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.results-item {
+  line-height: 1.4;
+}
+
+.results-more {
+  margin-top: 4px;
+  font-style: italic;
+  color: #666;
+}
+
+.results-reference {
+  margin-bottom: 8px;
+}
+
+.results-reference-name {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.results-reference-file {
+  margin-left: 12px;
+  line-height: 1.4;
+}
+
+.results-reference-more {
+  margin-left: 12px;
+  font-style: italic;
+  color: #666;
+}
+
+.results-error {
+  color: #c97d7d;
+  line-height: 1.4;
+}
+

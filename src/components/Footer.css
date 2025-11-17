@@ -1,0 +1,18 @@
+.footer {
+  background: #f3f3f3;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-top: 1px solid #e1e1e1;
+  -webkit-app-region: no-drag;
+}
+
+.footer-text {
+  font-size: 12px;
+  font-weight: 400;
+  color: #666666;
+  font-family: 'Segoe UI', sans-serif;
+}
+

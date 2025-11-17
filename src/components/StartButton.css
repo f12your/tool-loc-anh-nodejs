@@ -1,0 +1,38 @@
+.start-button {
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #0078d4 0%, #106ebe 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s;
+  align-self: center;
+  margin: 16px 0;
+  -webkit-app-region: no-drag;
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 120, 212, 0.3);
+  letter-spacing: 0.5px;
+}
+
+.start-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #106ebe 0%, #005a9e 100%);
+  box-shadow: 0 6px 16px rgba(0, 120, 212, 0.4);
+  transform: translateY(-2px);
+}
+
+.start-button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0, 120, 212, 0.3);
+}
+
+.start-button:disabled {
+  background: #c1c1c1;
+  cursor: not-allowed;
+  opacity: 1;
+  box-shadow: none;
+  transform: none;
+}
+

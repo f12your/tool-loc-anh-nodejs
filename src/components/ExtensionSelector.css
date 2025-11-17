@@ -1,0 +1,127 @@
+.extension-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #fafafa;
+  padding: 16px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s;
+}
+
+.extension-selector:hover {
+  border-color: #0078d4;
+  box-shadow: 0 2px 8px rgba(0, 120, 212, 0.1);
+}
+
+.extension-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.extension-scroll-container {
+  background-color: #ffffff;
+  border: 2px solid #d1d1d1;
+  border-radius: 6px;
+  padding: 16px;
+  max-height: 180px;
+  overflow-y: auto;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.extension-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.extension-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.extension-group-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.extension-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.extension-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #1a1a1a;
+  cursor: pointer;
+  font-weight: 400;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.extension-checkbox:hover {
+  background-color: #f0f0f0;
+}
+
+.extension-checkbox input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.extension-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.extension-btn-select {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #107c10 0%, #0e6e0e 100%);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+  -webkit-app-region: no-drag;
+  box-shadow: 0 2px 4px rgba(16, 124, 16, 0.2);
+}
+
+.extension-btn-select:hover {
+  background: linear-gradient(135deg, #0e6e0e 0%, #0c5e0c 100%);
+  box-shadow: 0 4px 8px rgba(16, 124, 16, 0.3);
+  transform: translateY(-1px);
+}
+
+.extension-btn-deselect {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #d13438 0%, #c02a2e 100%);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+  -webkit-app-region: no-drag;
+  box-shadow: 0 2px 4px rgba(209, 52, 56, 0.2);
+}
+
+.extension-btn-deselect:hover {
+  background: linear-gradient(135deg, #c02a2e 0%, #a82428 100%);
+  box-shadow: 0 4px 8px rgba(209, 52, 56, 0.3);
+  transform: translateY(-1px);
+}
+

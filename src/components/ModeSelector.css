@@ -1,0 +1,51 @@
+.mode-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #fafafa;
+  padding: 16px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s;
+}
+
+.mode-selector:hover {
+  border-color: #0078d4;
+  box-shadow: 0 2px 8px rgba(0, 120, 212, 0.1);
+}
+
+.mode-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.mode-options {
+  display: flex;
+  gap: 20px;
+  padding-left: 20px;
+}
+
+.mode-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #1a1a1a;
+  cursor: pointer;
+  font-weight: 400;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.mode-option:hover {
+  background-color: #f0f0f0;
+}
+
+.mode-option input[type="radio"] {
+  cursor: pointer;
+}
+
